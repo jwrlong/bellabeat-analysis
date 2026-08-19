@@ -1,0 +1,13 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-toolsai.jupyter",
+    "adamraichu.pdf-viewer",
+    "mechatroner.rainbow-csv",
+    "janisdd.vscode-edit-csv",
+    "GrapeCity.gc-excelviewer",
+    "randomfractalsinc.vscode-data-preview",
+    "REditorSupport.r",
+    "mtxr.sqltools"
+  ]
+}

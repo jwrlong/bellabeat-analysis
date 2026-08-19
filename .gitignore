@@ -1,0 +1,11 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.mplconfig/
+.env
